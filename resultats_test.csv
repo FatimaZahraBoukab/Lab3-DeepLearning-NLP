@@ -1,0 +1,5 @@
+Modèle,Accuracy,Precision (macro),Recall (macro),F1 (macro)
+RNN,0.553,0.523,0.546,0.527
+BiRNN,0.593,0.549,0.556,0.552
+GRU,0.627,0.574,0.558,0.562
+LSTM,0.696,0.65,0.603,0.611
